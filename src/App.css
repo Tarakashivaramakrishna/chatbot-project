@@ -1,0 +1,72 @@
+            body{
+                font-family:Arial;
+                margin-top:0px;
+                margin-bottom:0px;
+            }
+            .send-button{
+                    background-color:rgb(25,135,84);
+                    color:white;
+                    padding:8px 16px;
+                    border:none;
+                    border-radius:7px;
+                    margin:10px;
+                    cursor:pointer;  
+            }
+            .chat-input
+            {
+                padding:8px 10px;
+                border-radius:7px;
+                border:1px solid;
+                box-sizing:border-box;
+                outline:none;
+                font-size:15px;
+                flex: 1;
+            }
+            .chat-input-container
+            {
+                display:flex;
+                align-items:center;
+                gap:8px;
+                margin:10px;
+            }
+            .app-container
+            {
+                max-width: 600px;
+                margin-left:auto;
+                margin-right:auto;
+                height:100vh;
+                display:flex;
+                flex-direction:column;
+            }
+            .chat-message-user
+            {
+                display:flex;
+                justify-content:end;
+                align-items:start;
+            }
+            .chat-message-robot
+            {
+                display:flex;
+                align-items: start;
+
+            }
+            .chat-message-text
+            {
+                background-color:rgb(238,238,238);
+                padding:15px 20px;
+                border-radius:8px;
+                margin-right:10px;
+                margin-left:10px;
+                margin-bottom:20px;
+                max-width:300px;
+            }
+            .chat-messages-profile
+            {
+                width: 50px;
+            }
+            .chat-messages-container
+            {
+                flex-grow: 1;
+                overflow: scroll;
+                scrollbar-width: none;
+            }
